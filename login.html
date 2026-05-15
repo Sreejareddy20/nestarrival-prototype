@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NestArrival - Log In</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="register-body">
+  
+  <div class="split-layout">
+    
+    <!-- Left Side -->
+    <div class="split-left">
+      <div class="split-left-content">
+        <a href="index.html" class="logo-container logo-light" style="margin-bottom: 3rem;">
+          <div class="logo-icon-bg logo-icon-bg-light">
+            <i data-lucide="home" class="logo-icon"></i>
+          </div>
+          <span class="logo-text">NestArrival</span>
+        </a>
+        
+        <div class="left-hero">
+          <h1 class="left-title">Welcome back!</h1>
+          <p class="left-subtitle">Access your verified housing account and continue your journey</p>
+          
+          <ul class="left-features">
+            <li>
+              <div class="check-circle"><i data-lucide="check" class="check-icon"></i></div>
+              Secure encrypted login
+            </li>
+            <li>
+              <div class="check-circle"><i data-lucide="check" class="check-icon"></i></div>
+              Access verified properties
+            </li>
+            <li>
+              <div class="check-circle"><i data-lucide="check" class="check-icon"></i></div>
+              Connect with trusted landlords
+            </li>
+          </ul>
+        </div>
+        
+        <div class="left-footer">
+          Protected by enterprise-grade security
+        </div>
+      </div>
+    </div>
+    
+    <!-- Right Side -->
+    <div class="split-right">
+      <div class="split-right-content">
+        
+        <a href="index.html" class="back-link">
+          <i data-lucide="arrow-left" class="back-icon"></i> Back to Home
+        </a>
+        
+        <div class="form-header" style="margin-bottom: 2rem;">
+          <h2 class="form-title">Log In</h2>
+          <p class="form-subtitle">Enter your credentials to access your account</p>
+        </div>
+        
+        <!-- Form -->
+        <div class="form-group" style="margin-bottom: -1px;">
+          <input type="email" class="form-input" placeholder="Email Address" style="border-bottom-left-radius: 0; border-bottom-right-radius: 0;">
+        </div>
+        
+        <div class="form-group">
+          <input type="password" class="form-input" placeholder="Password" style="border-top-left-radius: 0; border-top-right-radius: 0;">
+          <i data-lucide="eye" class="input-icon"></i>
+        </div>
+        
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem; font-size: 0.9rem;">
+          <div style="color: var(--text-dark); font-weight: 500;">Remember me</div>
+          <a href="#" style="color: var(--primary); font-weight: 500; text-decoration: none;">Forgot password?</a>
+        </div>
+        
+        <a href="dashboard.html" class="btn btn-primary btn-full" style="font-size: 1rem; padding: 0.8rem; margin-bottom: 1.5rem;">Log In</a>
+        
+        <div class="divider-with-text">
+          <span>OR</span>
+        </div>
+        
+        <button class="btn btn-outline btn-full" style="display:flex; gap:0.5rem; justify-content:center; color: var(--text-dark); border-color: var(--border-color); font-weight: 600; padding: 0.8rem; margin-bottom: 2rem;">
+          Continue with Google
+        </button>
+        
+        <div class="form-footer" style="margin-bottom: 1.5rem;">
+          Don't have an account? <a href="register.html" class="text-link" style="color: var(--primary);">Sign up</a>
+        </div>
+        
+        <div class="security-notice">
+          <strong>Security Notice:</strong> Never share your password with anyone. NestArrival will never ask for your password via email or phone.
+        </div>
+        
+      </div>
+    </div>
+    
+  </div>
+
+  <script>
+    lucide.createIcons();
+  </script>
+</body>
+</html>

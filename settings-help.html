@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NestArrival - Settings (Help & Support)</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="settings-body">
+
+  <header class="messages-header" style="background: white; margin-bottom: 2rem;">
+    <a href="dashboard.html" style="display:flex; align-items:center; gap:0.5rem; color:var(--text-dark); text-decoration:none; font-weight:500;">
+      <i data-lucide="arrow-left" style="width:18px;height:18px;"></i> Back
+    </a>
+    <h1 style="font-size: 1.2rem; font-weight: 700; margin-left: 1rem;">Settings</h1>
+  </header>
+
+  <div class="settings-layout">
+    
+    <div class="settings-nav">
+      <a href="settings.html" class="settings-nav-item">
+        <div class="settings-nav-content"><i data-lucide="user" style="width:20px;height:20px;"></i> Profile</div>
+        <i data-lucide="chevron-right" style="width:16px;height:16px;color:var(--text-muted);"></i>
+      </a>
+      <a href="settings-notifications.html" class="settings-nav-item">
+        <div class="settings-nav-content"><i data-lucide="bell" style="width:20px;height:20px;"></i> Notifications</div>
+        <i data-lucide="chevron-right" style="width:16px;height:16px;color:var(--text-muted);"></i>
+      </a>
+      <a href="settings-security.html" class="settings-nav-item">
+        <div class="settings-nav-content"><i data-lucide="shield" style="width:20px;height:20px;"></i> Security</div>
+        <i data-lucide="chevron-right" style="width:16px;height:16px;color:var(--text-muted);"></i>
+      </a>
+      <a href="settings-billing.html" class="settings-nav-item">
+        <div class="settings-nav-content"><i data-lucide="credit-card" style="width:20px;height:20px;"></i> Billing</div>
+        <i data-lucide="chevron-right" style="width:16px;height:16px;color:var(--text-muted);"></i>
+      </a>
+      <a href="settings-help.html" class="settings-nav-item active">
+        <div class="settings-nav-content"><i data-lucide="help-circle" style="width:20px;height:20px;"></i> Help & Support</div>
+        <i data-lucide="chevron-right" style="width:16px;height:16px;color:var(--primary);"></i>
+      </a>
+      <div class="settings-nav-divider"></div>
+      <a href="index.html" class="settings-nav-item"><div class="settings-nav-content"><i data-lucide="log-out" style="width:20px;height:20px;"></i> Log Out</div></a>
+
+    </div>
+
+    <div>
+      <div class="settings-card">
+        <h2 class="settings-card-title">Help & Support</h2>
+        
+        <a href="#" class="help-list-item">
+          <span>FAQ & Help Center</span>
+          <i data-lucide="chevron-right" style="width:18px;height:18px;color:var(--text-dark);"></i>
+        </a>
+        <a href="#" class="help-list-item">
+          <span>Contact Support</span>
+          <i data-lucide="chevron-right" style="width:18px;height:18px;color:var(--text-dark);"></i>
+        </a>
+        <a href="#" class="help-list-item">
+          <span>Report a Problem</span>
+          <i data-lucide="chevron-right" style="width:18px;height:18px;color:var(--text-dark);"></i>
+        </a>
+        <a href="#" class="help-list-item">
+          <span>Safety & Security Tips</span>
+          <i data-lucide="chevron-right" style="width:18px;height:18px;color:var(--text-dark);"></i>
+        </a>
+      </div>
+
+      <div class="settings-card">
+        <h2 class="settings-card-title">Contact Information</h2>
+        
+        <div class="contact-info-block">
+          <div class="contact-label">Email</div>
+          <div class="contact-value">support@nestarrival.com</div>
+        </div>
+        
+        <div class="contact-info-block" style="margin-bottom: 0;">
+          <div class="contact-label">Response Time</div>
+          <div class="contact-value">Within 24 hours</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <script>lucide.createIcons();</script>
+</body>
+</html>

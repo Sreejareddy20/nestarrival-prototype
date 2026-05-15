@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NestArrival - Landlord Verification</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="register-body">
+
+  <div class="split-layout">
+    <!-- Left Side: Branding -->
+    <div class="split-left">
+      <div class="split-left-content">
+        <a href="index.html" class="logo-container logo-light">
+          <div class="logo-icon-bg logo-icon-bg-light">
+            <i data-lucide="home" class="logo-icon"></i>
+          </div>
+          <span class="logo-text text-white">NestArrival</span>
+        </a>
+
+        <div class="left-hero">
+          <div style="display:flex; align-items:center; gap:0.5rem; margin-bottom: 1.5rem;">
+            <i data-lucide="building" style="width:32px; height:32px; color:white;"></i>
+            <h1 class="left-title" style="margin-bottom: 0;">Landlord Verification</h1>
+          </div>
+          <p class="left-subtitle">Complete landlord-specific verification to list your properties and connect with verified tenants</p>
+
+          <ul class="verify-nav" style="margin-top: 2.5rem;">
+            <li class="active">
+              <div class="step-circle" style="background-color: white; color: var(--primary);">1</div>
+              <span>Select Government ID</span>
+            </li>
+            <li>
+              <div class="step-circle">2</div>
+              <span>Upload ID Documents</span>
+            </li>
+            <li>
+              <div class="step-circle">3</div>
+              <span>Property Ownership Proof</span>
+            </li>
+            <li>
+              <div class="step-circle">4</div>
+              <span>Address & Business Proof</span>
+            </li>
+            <li>
+              <div class="step-circle">5</div>
+              <span>Review & Submit</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="left-footer" style="display:flex; align-items:center; gap:0.5rem;">
+          <i data-lucide="shield" style="width:16px;height:16px;"></i>
+          <p>Your documents are encrypted and secure</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right Side: Form -->
+    <div class="split-right">
+      <div class="split-right-content">
+        
+        <a href="verify-phone-landlord.html" class="back-link">
+          <i data-lucide="arrow-left" class="back-icon"></i> Back
+        </a>
+
+        <div class="progress-container">
+          <div class="progress-bars">
+            <div class="progress-bar active"></div>
+            <div class="progress-bar"></div>
+            <div class="progress-bar"></div>
+            <div class="progress-bar"></div>
+            <div class="progress-bar"></div>
+          </div>
+          <p class="progress-text">Step 1 of 5</p>
+        </div>
+
+        <div class="form-header">
+          <h2 class="form-title">Select ID Type</h2>
+          <p class="form-subtitle">Choose the government ID you want to upload</p>
+        </div>
+
+        <div class="form-group" style="margin-bottom: 2rem;">
+          <select class="form-input">
+            <option value="" disabled selected>Government ID Type</option>
+            <option value="passport">Passport</option>
+            <option value="driver_license">Driver's License</option>
+            <option value="national_id">National ID Card</option>
+          </select>
+        </div>
+
+        <div class="info-box warning-box" style="background-color: #fffbeb; border-color: #fef08a; color: #92400e; margin-bottom: 2rem;">
+          <strong style="color: #92400e;">Important:</strong> Ensure your ID is valid, not expired, and matches your legal name
+        </div>
+
+        <a href="kyc-step2-landlord.html" class="btn btn-primary btn-full btn-continue">Continue</a>
+
+      </div>
+    </div>
+  </div>
+
+  <script>
+    lucide.createIcons();
+  </script>
+</body>
+</html>

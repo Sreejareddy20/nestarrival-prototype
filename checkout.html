@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NestArrival - Checkout</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body style="background-color: var(--bg-color);">
+
+  <!-- Top Navigation -->
+  <nav class="dashboard-nav">
+    <a href="dashboard.html" class="logo-container" style="text-decoration: none;">
+      <div class="logo-icon-bg">
+        <i data-lucide="home" class="logo-icon"></i>
+      </div>
+      <span class="logo-text">NestArrival</span>
+    </a>
+    
+    <a href="premium.html" style="display:flex; align-items:center; gap:0.5rem; color:var(--text-dark); text-decoration:none; font-weight:500;">
+      <i data-lucide="arrow-left" style="width:18px;height:18px;"></i> Back
+    </a>
+  </nav>
+
+  <div class="dashboard-container" style="padding-top: 3rem;">
+    
+    <div class="premium-hero" style="margin-bottom: 3rem; padding-top: 0;">
+      <div style="background:var(--primary); color:white; width:56px; height:56px; border-radius:12px; display:flex; align-items:center; justify-content:center; margin: 0 auto 1rem;">
+        <i data-lucide="crown" style="width:28px; height:28px;"></i>
+      </div>
+      <h1 style="font-size: 2.2rem; font-weight: 700; margin-bottom: 0.5rem;">Complete Your Premium Upgrade</h1>
+      <p style="color: var(--text-muted); font-size: 1rem;">Secure checkout powered by Stripe</p>
+    </div>
+
+    <div class="checkout-layout">
+      
+      <!-- Left Column (Forms) -->
+      <div>
+        
+        <div style="background: white; border: 1px solid var(--border-color); border-radius: 12px; padding: 2rem; margin-bottom: 2rem;">
+          <h2 class="checkout-section-title">Select Payment Method</h2>
+          
+          <div class="payment-method active">
+            <i data-lucide="credit-card" style="width:24px;height:24px;color:var(--primary);"></i>
+            <div>
+              <div style="font-weight:600;color:var(--text-dark);">Credit or Debit Card</div>
+              <div style="font-size:0.85rem;color:var(--text-muted);">Visa, Mastercard, Amex</div>
+            </div>
+          </div>
+          
+          <div class="payment-method">
+            <i data-lucide="smartphone" style="width:24px;height:24px;color:var(--text-muted);"></i>
+            <div>
+              <div style="font-weight:600;color:var(--text-dark);">Apple Pay</div>
+              <div style="font-size:0.85rem;color:var(--text-muted);">Fast and secure</div>
+            </div>
+          </div>
+          
+          <div class="payment-method">
+            <i data-lucide="wallet" style="width:24px;height:24px;color:var(--text-muted);"></i>
+            <div>
+              <div style="font-weight:600;color:var(--text-dark);">Google Pay</div>
+              <div style="font-size:0.85rem;color:var(--text-muted);">Quick checkout</div>
+            </div>
+          </div>
+        </div>
+
+        <div style="background: white; border: 1px solid var(--border-color); border-radius: 12px; padding: 2rem; margin-bottom: 2rem;">
+          <h2 class="checkout-section-title">Card Details</h2>
+          
+          <div style="margin-bottom: 1rem; position: relative;">
+            <input type="text" class="form-input-checkout" placeholder="Card Number" value="1234 5678 9012 3456" style="padding-right: 3rem;">
+            <i data-lucide="credit-card" style="position:absolute; right:1rem; top:50%; transform:translateY(-50%); color:var(--text-muted);"></i>
+          </div>
+          
+          <div style="margin-bottom: 1rem;">
+            <input type="text" class="form-input-checkout" placeholder="Cardholder Name" value="John Doe">
+          </div>
+          
+          <div class="form-grid">
+            <input type="text" class="form-input-checkout" placeholder="MM/YY" value="12/24">
+            <input type="text" class="form-input-checkout" placeholder="CVC" value="123">
+          </div>
+          
+          <div style="font-size: 0.85rem; color: var(--text-muted); margin-top: 1.5rem; display: flex; align-items: center; gap: 0.5rem;">
+            <i data-lucide="lock" style="width:14px;height:14px;"></i> Your payment information is encrypted and secure
+          </div>
+        </div>
+
+        <div style="background: white; border: 1px solid var(--border-color); border-radius: 12px; padding: 2rem; margin-bottom: 2rem;">
+          <h2 class="checkout-section-title">Billing Information</h2>
+          
+          <div style="margin-bottom: 1rem;">
+            <label style="display:block; font-size:0.85rem; color:var(--text-muted); margin-bottom:0.3rem;">Email Address</label>
+            <input type="email" class="form-input-checkout" value="john.doe@example.com">
+          </div>
+          
+          <div>
+            <label style="display:block; font-size:0.85rem; color:var(--text-muted); margin-bottom:0.3rem;">Country</label>
+            <input type="text" class="form-input-checkout" value="Canada">
+          </div>
+        </div>
+
+        <p style="font-size: 0.85rem; color: var(--text-muted); line-height: 1.5;">
+          By completing this purchase, you agree to our <a href="#" style="color:var(--primary);text-decoration:none;">Terms of Service</a> and <a href="#" style="color:var(--primary);text-decoration:none;">Refund Policy</a>.<br>
+          Subscription renews monthly at $19 unless cancelled.
+        </p>
+
+      </div>
+
+      <!-- Right Column (Sidebar) -->
+      <div>
+        
+        <div class="order-summary">
+          <h3 style="font-size: 1.2rem; font-weight: 600; margin-bottom: 1.5rem;">Order Summary</h3>
+          
+          <div style="display:flex; justify-content:space-between; margin-bottom:1.5rem;">
+            <div>
+              <div style="font-weight:600; color:var(--text-dark);">Premium Monthly</div>
+              <div style="font-size:0.85rem; color:var(--text-muted);">Billed monthly</div>
+            </div>
+            <div style="font-weight:600; color:var(--text-dark);">$19</div>
+          </div>
+          
+          <div class="summary-row">
+            <span style="color:var(--text-muted);">Subtotal</span>
+            <span>$19.00</span>
+          </div>
+          <div class="summary-row">
+            <span style="color:var(--text-muted);">Tax</span>
+            <span>$0.00</span>
+          </div>
+          
+          <div class="summary-row total">
+            <span>Total</span>
+            <span>$19.00</span>
+          </div>
+          
+          <a href="dashboard.html" class="btn btn-primary btn-full" style="display:block; text-align:center; font-size:1.05rem; padding:1rem; margin-top:1.5rem; margin-bottom:1rem;">Pay $19.00</a>
+          
+          <div style="text-align:center; font-size:0.8rem; color:var(--text-muted); display:flex; align-items:center; justify-content:center; gap:0.3rem;">
+            <i data-lucide="lock" style="width:12px;height:12px;"></i> Secure payment via Stripe
+          </div>
+        </div>
+
+        <div class="what-you-get">
+          <h3 style="font-size: 1.1rem; font-weight: 600; margin-bottom: 1rem; display:flex; align-items:center; gap:0.5rem; color:var(--primary);"><i data-lucide="crown" style="width:20px;height:20px;"></i> What You Get</h3>
+          <ul style="list-style: none; font-size: 0.9rem; color: var(--text-dark); display:flex; flex-direction:column; gap:0.8rem;">
+            <li><i data-lucide="check-circle" style="color:var(--accent-green);width:16px;height:16px;vertical-align:text-bottom;margin-right:0.5rem;"></i> Unlimited property access</li>
+            <li><i data-lucide="check-circle" style="color:var(--accent-green);width:16px;height:16px;vertical-align:text-bottom;margin-right:0.5rem;"></i> Direct landlord messaging</li>
+            <li><i data-lucide="check-circle" style="color:var(--accent-green);width:16px;height:16px;vertical-align:text-bottom;margin-right:0.5rem;"></i> AI property assistant</li>
+            <li><i data-lucide="check-circle" style="color:var(--accent-green);width:16px;height:16px;vertical-align:text-bottom;margin-right:0.5rem;"></i> Priority applications</li>
+            <li><i data-lucide="check-circle" style="color:var(--accent-green);width:16px;height:16px;vertical-align:text-bottom;margin-right:0.5rem;"></i> <strong>100% refund guarantee</strong></li>
+          </ul>
+        </div>
+
+        <div class="guarantee-sm">
+          <h4 style="color:#065f46; font-size:0.95rem; font-weight:600; margin-bottom:0.5rem; display:flex; align-items:center; gap:0.4rem;"><i data-lucide="shield-check" style="width:18px;height:18px;"></i> 100% Money-Back Guarantee</h4>
+          <p style="color:#064e3b; font-size:0.85rem; opacity:0.9; margin:0; line-height:1.4;">If you don't find a home within 30 days, we'll refund your full payment automatically.</p>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+
+  <script>
+    lucide.createIcons();
+  </script>
+</body>
+</html>

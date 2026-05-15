@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NestArrival - Find Your Perfect Home</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body style="background-color: var(--bg-color);">
+
+  <!-- Top Navigation -->
+  <nav class="dashboard-nav">
+    <a href="dashboard.html" class="logo-container" style="text-decoration: none;">
+      <div class="logo-icon-bg">
+        <i data-lucide="home" class="logo-icon"></i>
+      </div>
+      <span class="logo-text">NestArrival</span>
+    </a>
+    
+    <div class="dashboard-icons">
+      <button class="btn btn-primary" onclick="window.location.href='premium.html'" style="padding: 0.5rem 1rem; font-size: 0.9rem;"><i data-lucide="crown" style="width:16px; height:16px;"></i> Upgrade to Premium</button>
+      <div class="avatar">
+        <i data-lucide="user" style="width:20px; height:20px;"></i>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Search Container -->
+  <div class="dashboard-container">
+    
+    <div class="search-header">
+      <h1 class="dashboard-title">Find Your Perfect Home</h1>
+      <p style="color: var(--text-muted); font-size: 1.05rem;">Browse 6 verified properties across Canada</p>
+    </div>
+
+    <!-- Search Bar & Toggles -->
+    <div class="search-bar-container">
+      <div class="search-input-wrapper">
+        <i data-lucide="search" class="search-icon"></i>
+        <input type="text" class="search-input" placeholder="Search by city, neighborhood, or university...">
+      </div>
+      <button class="filter-btn" id="filterToggleBtn">
+        <i data-lucide="sliders-horizontal" style="width:18px;height:18px;"></i> Filters
+      </button>
+      <div style="display: flex; gap: 0.5rem; border: 1px solid var(--border-color); border-radius: 12px; padding: 0.2rem; background: white;">
+        <button class="view-toggle-btn active" id="gridViewBtn" style="border:none; padding: 0.5rem; background: var(--accent-purple-light);">
+          <i data-lucide="layout-grid" style="width:18px;height:18px;"></i>
+        </button>
+        <button class="view-toggle-btn" id="listViewBtn" style="border:none; padding: 0.5rem; background: transparent;">
+          <i data-lucide="list" style="width:18px;height:18px;"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Filters Panel (Hidden by default) -->
+    <div class="filters-panel" id="filtersPanel">
+      <button id="closeFilters" style="position: absolute; right: 1.5rem; top: 1.5rem; background:none; border:none; cursor:pointer;"><i data-lucide="x" style="color:var(--text-muted);"></i></button>
+      <h3 style="margin-bottom: 1.5rem;">Filters</h3>
+      <div class="filters-grid">
+        <div>
+          <h4 class="filter-col-title">Price Range</h4>
+          <input type="range" style="width:100%; margin-bottom: 0.5rem;" min="500" max="2000" value="1200">
+          <div style="display: flex; justify-content: space-between; font-size: 0.85rem; color: var(--text-muted);">
+            <span>$500</span><span>$2000</span>
+          </div>
+        </div>
+        <div>
+          <h4 class="filter-col-title">Property Type</h4>
+          <label class="checkbox-group"><input type="checkbox" class="checkbox-input"><span class="checkbox-label">Studio</span></label>
+          <label class="checkbox-group"><input type="checkbox" class="checkbox-input"><span class="checkbox-label">1 Bedroom</span></label>
+          <label class="checkbox-group"><input type="checkbox" class="checkbox-input"><span class="checkbox-label">2+ Bedrooms</span></label>
+          <label class="checkbox-group"><input type="checkbox" class="checkbox-input"><span class="checkbox-label">Shared Room</span></label>
+        </div>
+        <div>
+          <h4 class="filter-col-title">Amenities</h4>
+          <label class="checkbox-group"><input type="checkbox" class="checkbox-input" checked><span class="checkbox-label">Verified Only</span></label>
+          <label class="checkbox-group"><input type="checkbox" class="checkbox-input"><span class="checkbox-label">Furnished</span></label>
+          <label class="checkbox-group"><input type="checkbox" class="checkbox-input"><span class="checkbox-label">WiFi Included</span></label>
+          <label class="checkbox-group"><input type="checkbox" class="checkbox-input"><span class="checkbox-label">Parking</span></label>
+        </div>
+        <div>
+          <h4 class="filter-col-title">Special Features</h4>
+          <label class="checkbox-group"><input type="checkbox" class="checkbox-input"><span class="checkbox-label">Female Only</span></label>
+          <label class="checkbox-group"><input type="checkbox" class="checkbox-input"><span class="checkbox-label">Pet Friendly</span></label>
+          <label class="checkbox-group"><input type="checkbox" class="checkbox-input"><span class="checkbox-label">Student Friendly</span></label>
+          <label class="checkbox-group"><input type="checkbox" class="checkbox-input"><span class="checkbox-label">Near University</span></label>
+        </div>
+      </div>
+      <div style="display: flex; gap: 1rem; margin-top: 2rem;">
+        <button class="btn btn-outline" style="padding: 0.5rem 1.5rem;">Clear All</button>
+        <button class="btn btn-primary" style="padding: 0.5rem 1.5rem;">Apply Filters</button>
+      </div>
+    </div>
+
+    <!-- Premium Banner CTA -->
+    <div class="premium-banner" style="padding: 1.5rem 2rem; margin-bottom: 2.5rem; border-radius: 12px;">
+      <div class="premium-content" style="display: flex; justify-content: space-between; width: 100%; align-items: center;">
+        <div>
+          <h3 style="font-size: 1.2rem; font-weight: 700; margin-bottom: 0.3rem;"><i data-lucide="crown" style="width:20px;height:20px;"></i> Unlock All Property Details</h3>
+          <p style="opacity: 0.9; font-size: 0.95rem; margin:0;">Upgrade to Premium to see exact addresses, contact landlords, and access AI assistance</p>
+        </div>
+        <button class="btn" onclick="window.location.href='premium.html'" style="background-color: white; color: var(--primary); font-weight: 600; white-space: nowrap;">Upgrade Now - $19</button>
+      </div>
+    </div>
+
+    <!-- Properties Container (Dynamic Grid/List) -->
+    <div id="propertiesContainer" class="properties-grid">
+      
+      <!-- Card 1 -->
+      <a href="property-details.html" class="property-card-grid property-item">
+        <div class="property-img-wrapper">
+          <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=600&auto=format&fit=crop" alt="Property" class="property-img">
+          <div class="property-badge"><i data-lucide="shield-check" style="width:14px;height:14px;"></i> Verified</div>
+          <button class="fav-btn" onclick="event.preventDefault()"><i data-lucide="heart" style="width:18px;height:18px;"></i></button>
+        </div>
+        <div class="property-info">
+          <h3 class="property-name" style="font-size: 1.2rem; margin-bottom: 0.3rem;">Modern Studio Apartment</h3>
+          <p class="property-loc" style="font-size: 0.9rem; margin-bottom: 1rem;"><i data-lucide="map-pin" style="width:14px;height:14px;"></i> Downtown Toronto, ON</p>
+          <div class="property-features">
+            <span><i data-lucide="bed" style="width:16px;height:16px;"></i> 1</span>
+            <span><i data-lucide="bath" style="width:16px;height:16px;"></i> 1</span>
+            <span style="color:#eab308;"><i data-lucide="star" style="width:16px;height:16px;fill:currentColor;"></i> <span style="color:var(--text-dark);font-weight:500;">4.8</span></span>
+          </div>
+          <div class="property-tags">
+            <span class="tag">WiFi</span><span class="tag">Parking</span><span class="tag">Laundry</span>
+          </div>
+          <div style="display: flex; justify-content: space-between; align-items: flex-end; margin-top: auto;">
+            <div class="property-price" style="font-size: 1.5rem;">$1200 <span style="display:block; font-size:0.8rem; margin-top:-0.2rem;">/month</span></div>
+            <button class="btn btn-outline" style="padding: 0.4rem 1rem; font-size: 0.85rem;">View Details</button>
+          </div>
+        </div>
+      </a>
+
+      <!-- Card 2 -->
+      <a href="property-details.html" class="property-card-grid property-item">
+        <div class="property-img-wrapper">
+          <img src="https://images.unsplash.com/photo-1502672260266-1c1c24240f38?w=600&auto=format&fit=crop" alt="Property" class="property-img">
+          <div class="property-badge"><i data-lucide="shield-check" style="width:14px;height:14px;"></i> Verified</div>
+          <button class="fav-btn" onclick="event.preventDefault()"><i data-lucide="heart" style="width:18px;height:18px;"></i></button>
+        </div>
+        <div class="property-info">
+          <h3 class="property-name" style="font-size: 1.2rem; margin-bottom: 0.3rem;">Cozy 1BR Near University</h3>
+          <p class="property-loc" style="font-size: 0.9rem; margin-bottom: 1rem;"><i data-lucide="map-pin" style="width:14px;height:14px;"></i> Vancouver, BC</p>
+          <div class="property-features">
+            <span><i data-lucide="bed" style="width:16px;height:16px;"></i> 1</span>
+            <span><i data-lucide="bath" style="width:16px;height:16px;"></i> 1</span>
+            <span style="color:#eab308;"><i data-lucide="star" style="width:16px;height:16px;fill:currentColor;"></i> <span style="color:var(--text-dark);font-weight:500;">4.9</span></span>
+          </div>
+          <div class="property-tags">
+            <span class="tag">WiFi</span><span class="tag">Near Transit</span><span class="tag">Student Friendly</span>
+          </div>
+          <div style="display: flex; justify-content: space-between; align-items: flex-end; margin-top: auto;">
+            <div class="property-price" style="font-size: 1.5rem;">$950 <span style="display:block; font-size:0.8rem; margin-top:-0.2rem;">/month</span></div>
+            <button class="btn btn-outline" style="padding: 0.4rem 1rem; font-size: 0.85rem;">View Details</button>
+          </div>
+        </div>
+      </a>
+
+      <!-- Card 3 -->
+      <a href="property-details.html" class="property-card-grid property-item">
+        <div class="property-img-wrapper">
+          <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=600&auto=format&fit=crop" alt="Property" class="property-img">
+          <div class="property-badge"><i data-lucide="shield-check" style="width:14px;height:14px;"></i> Verified</div>
+          <button class="fav-btn" onclick="event.preventDefault()"><i data-lucide="heart" style="width:18px;height:18px;"></i></button>
+        </div>
+        <div class="property-info">
+          <h3 class="property-name" style="font-size: 1.2rem; margin-bottom: 0.3rem;">Spacious 2BR Family Home</h3>
+          <p class="property-loc" style="font-size: 0.9rem; margin-bottom: 1rem;"><i data-lucide="map-pin" style="width:14px;height:14px;"></i> Mississauga, ON</p>
+          <div class="property-features">
+            <span><i data-lucide="bed" style="width:16px;height:16px;"></i> 2</span>
+            <span><i data-lucide="bath" style="width:16px;height:16px;"></i> 2</span>
+            <span style="color:#eab308;"><i data-lucide="star" style="width:16px;height:16px;fill:currentColor;"></i> <span style="color:var(--text-dark);font-weight:500;">4.7</span></span>
+          </div>
+          <div class="property-tags">
+            <span class="tag">Parking</span><span class="tag">Pet Friendly</span><span class="tag">Garden</span>
+          </div>
+          <div style="display: flex; justify-content: space-between; align-items: flex-end; margin-top: auto;">
+            <div class="property-price" style="font-size: 1.5rem;">$1650 <span style="display:block; font-size:0.8rem; margin-top:-0.2rem;">/month</span></div>
+            <button class="btn btn-outline" style="padding: 0.4rem 1rem; font-size: 0.85rem;">View Details</button>
+          </div>
+        </div>
+      </a>
+
+      <!-- Card 4 -->
+      <a href="property-details.html" class="property-card-grid property-item">
+        <div class="property-img-wrapper">
+          <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=600&auto=format&fit=crop" alt="Property" class="property-img">
+          <div class="property-badge"><i data-lucide="shield-check" style="width:14px;height:14px;"></i> Verified</div>
+          <button class="fav-btn" onclick="event.preventDefault()"><i data-lucide="heart" style="width:18px;height:18px;"></i></button>
+        </div>
+        <div class="property-info">
+          <h3 class="property-name" style="font-size: 1.2rem; margin-bottom: 0.3rem;">Shared Room - Female Only</h3>
+          <p class="property-loc" style="font-size: 0.9rem; margin-bottom: 1rem;"><i data-lucide="map-pin" style="width:14px;height:14px;"></i> Toronto, ON</p>
+          <div class="property-features">
+            <span><i data-lucide="bed" style="width:16px;height:16px;"></i> 1</span>
+            <span><i data-lucide="bath" style="width:16px;height:16px;"></i> 1</span>
+            <span style="color:#eab308;"><i data-lucide="star" style="width:16px;height:16px;fill:currentColor;"></i> <span style="color:var(--text-dark);font-weight:500;">4.6</span></span>
+          </div>
+          <div class="property-tags">
+            <span class="tag">WiFi</span><span class="tag">Shared Kitchen</span><span class="tag">Female Only</span>
+          </div>
+          <div style="display: flex; justify-content: space-between; align-items: flex-end; margin-top: auto;">
+            <div class="property-price" style="font-size: 1.5rem;">$650 <span style="display:block; font-size:0.8rem; margin-top:-0.2rem;">/month</span></div>
+            <button class="btn btn-outline" style="padding: 0.4rem 1rem; font-size: 0.85rem;">View Details</button>
+          </div>
+        </div>
+      </a>
+
+      <!-- Card 5 -->
+      <a href="property-details.html" class="property-card-grid property-item">
+        <div class="property-img-wrapper">
+          <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600&auto=format&fit=crop" alt="Property" class="property-img">
+          <div class="property-badge"><i data-lucide="shield-check" style="width:14px;height:14px;"></i> Verified</div>
+          <button class="fav-btn" onclick="event.preventDefault()"><i data-lucide="heart" style="width:18px;height:18px;"></i></button>
+        </div>
+        <div class="property-info">
+          <h3 class="property-name" style="font-size: 1.2rem; margin-bottom: 0.3rem;">Luxury Condo Downtown</h3>
+          <p class="property-loc" style="font-size: 0.9rem; margin-bottom: 1rem;"><i data-lucide="map-pin" style="width:14px;height:14px;"></i> Toronto, ON</p>
+          <div class="property-features">
+            <span><i data-lucide="bed" style="width:16px;height:16px;"></i> 1</span>
+            <span><i data-lucide="bath" style="width:16px;height:16px;"></i> 1</span>
+            <span style="color:#eab308;"><i data-lucide="star" style="width:16px;height:16px;fill:currentColor;"></i> <span style="color:var(--text-dark);font-weight:500;">4.9</span></span>
+          </div>
+          <div class="property-tags">
+            <span class="tag">WiFi</span><span class="tag">Gym</span><span class="tag">Pool</span>
+          </div>
+          <div style="display: flex; justify-content: space-between; align-items: flex-end; margin-top: auto;">
+            <div class="property-price" style="font-size: 1.5rem;">$1850 <span style="display:block; font-size:0.8rem; margin-top:-0.2rem;">/month</span></div>
+            <button class="btn btn-outline" style="padding: 0.4rem 1rem; font-size: 0.85rem;">View Details</button>
+          </div>
+        </div>
+      </a>
+
+      <!-- Card 6 -->
+      <a href="property-details.html" class="property-card-grid property-item">
+        <div class="property-img-wrapper">
+          <img src="https://images.unsplash.com/photo-1512918728675-ed5a9ecdebfd?w=600&auto=format&fit=crop" alt="Property" class="property-img">
+          <div class="property-badge"><i data-lucide="shield-check" style="width:14px;height:14px;"></i> Verified</div>
+          <button class="fav-btn" onclick="event.preventDefault()"><i data-lucide="heart" style="width:18px;height:18px;"></i></button>
+        </div>
+        <div class="property-info">
+          <h3 class="property-name" style="font-size: 1.2rem; margin-bottom: 0.3rem;">Student-Friendly Basement</h3>
+          <p class="property-loc" style="font-size: 0.9rem; margin-bottom: 1rem;"><i data-lucide="map-pin" style="width:14px;height:14px;"></i> Ottawa, ON</p>
+          <div class="property-features">
+            <span><i data-lucide="bed" style="width:16px;height:16px;"></i> 1</span>
+            <span><i data-lucide="bath" style="width:16px;height:16px;"></i> 1</span>
+            <span style="color:#eab308;"><i data-lucide="star" style="width:16px;height:16px;fill:currentColor;"></i> <span style="color:var(--text-dark);font-weight:500;">4.5</span></span>
+          </div>
+          <div class="property-tags">
+            <span class="tag">WiFi</span><span class="tag">Near University</span><span class="tag">Laundry</span>
+          </div>
+          <div style="display: flex; justify-content: space-between; align-items: flex-end; margin-top: auto;">
+            <div class="property-price" style="font-size: 1.5rem;">$800 <span style="display:block; font-size:0.8rem; margin-top:-0.2rem;">/month</span></div>
+            <button class="btn btn-outline" style="padding: 0.4rem 1rem; font-size: 0.85rem;">View Details</button>
+          </div>
+        </div>
+      </a>
+
+    </div>
+
+    <div style="text-align: center; margin-bottom: 3rem;">
+      <button class="btn btn-outline" style="padding: 0.8rem 3rem; background: white;">Load More Properties</button>
+    </div>
+
+  </div>
+
+  <script>
+    lucide.createIcons();
+
+    // Toggle Filters
+    const filterBtn = document.getElementById('filterToggleBtn');
+    const filtersPanel = document.getElementById('filtersPanel');
+    const closeFilters = document.getElementById('closeFilters');
+
+    filterBtn.addEventListener('click', () => {
+      filtersPanel.classList.toggle('active');
+    });
+    closeFilters.addEventListener('click', () => {
+      filtersPanel.classList.remove('active');
+    });
+
+    // Toggle View (Grid vs List)
+    const gridBtn = document.getElementById('gridViewBtn');
+    const listBtn = document.getElementById('listViewBtn');
+    const container = document.getElementById('propertiesContainer');
+    const items = document.querySelectorAll('.property-item');
+
+    gridBtn.addEventListener('click', () => {
+      gridBtn.classList.add('active');
+      listBtn.classList.remove('active');
+      gridBtn.style.background = 'var(--accent-purple-light)';
+      listBtn.style.background = 'transparent';
+      gridBtn.style.color = 'var(--primary)';
+      listBtn.style.color = '';
+      
+      container.className = 'properties-grid';
+      items.forEach(item => item.className = 'property-card-grid property-item');
+    });
+
+    listBtn.addEventListener('click', () => {
+      listBtn.classList.add('active');
+      gridBtn.classList.remove('active');
+      listBtn.style.background = 'var(--accent-purple-light)';
+      gridBtn.style.background = 'transparent';
+      listBtn.style.color = 'var(--primary)';
+      gridBtn.style.color = '';
+      
+      container.className = 'properties-list';
+      items.forEach(item => item.className = 'property-card-list property-item');
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NestArrival - Landlord Dashboard</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body style="background-color: var(--bg-color);">
+
+  <!-- Top Navigation -->
+  <nav class="dashboard-nav">
+    <a href="index.html" class="logo-container" style="text-decoration: none;">
+      <div class="logo-icon-bg">
+        <i data-lucide="home" class="logo-icon"></i>
+      </div>
+      <span class="logo-text">NestArrival</span>
+      <span style="background: var(--accent-purple-light); color: var(--primary); font-size: 0.75rem; padding: 0.2rem 0.6rem; border-radius: 20px; font-weight: 600; margin-left: 0.5rem;">Landlord</span>
+    </a>
+    
+    <div class="dashboard-icons">
+      <button class="btn btn-primary" style="display: flex; align-items: center; gap: 0.4rem; padding: 0.5rem 1rem; border-radius: 8px;">
+        <i data-lucide="plus" style="width:16px;height:16px;"></i> Add Property
+      </button>
+      <div class="icon-btn">
+        <i data-lucide="bell" style="width:22px; height:22px;"></i>
+        <div class="badge"></div>
+      </div>
+      <a href="messages.html" class="icon-btn" style="text-decoration:none;">
+        <i data-lucide="message-square" style="width:22px; height:22px;"></i>
+      </a>
+      <a href="settings.html" class="icon-btn" style="text-decoration:none;">
+        <i data-lucide="settings" style="width:22px; height:22px;"></i>
+      </a>
+      <a href="settings.html" class="avatar" style="text-decoration:none;">
+        <i data-lucide="user" style="width:20px; height:20px;"></i>
+      </a>
+    </div>
+  </nav>
+
+  <!-- Main Dashboard -->
+  <div class="dashboard-container">
+    
+    <div class="dashboard-header">
+      <h1 class="dashboard-title">Welcome back, Sarah!</h1>
+      <p style="color: var(--text-muted); font-size: 1.05rem;">Manage your properties and review tenant applications</p>
+    </div>
+
+    <!-- Stats Grid -->
+    <div class="dash-stats-grid" style="grid-template-columns: repeat(4, 1fr);">
+      
+      <!-- Card 1 -->
+      <div class="stat-card">
+        <div class="stat-icon-wrapper" style="background-color: var(--accent-purple-light); color: var(--primary);">
+          <i data-lucide="home" style="width:20px; height:20px;"></i>
+        </div>
+        <h3 class="stat-value">5</h3>
+        <p class="stat-label">Active Listings</p>
+        <p class="stat-sub">+1 this month</p>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="stat-card">
+        <div class="stat-icon-wrapper" style="background-color: var(--accent-purple-light); color: var(--primary);">
+          <i data-lucide="users" style="width:20px; height:20px;"></i>
+        </div>
+        <h3 class="stat-value">12</h3>
+        <p class="stat-label">Applications</p>
+        <p class="stat-sub">3 pending review</p>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="stat-card">
+        <div class="stat-icon-wrapper" style="background-color: var(--accent-blue-light); color: var(--accent-blue);">
+          <i data-lucide="eye" style="width:20px; height:20px;"></i>
+        </div>
+        <h3 class="stat-value">248</h3>
+        <p class="stat-label">Total Views</p>
+        <p class="stat-sub">+32 this week</p>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="stat-card">
+        <div class="stat-icon-wrapper" style="background-color: var(--accent-green-light); color: var(--accent-green);">
+          <i data-lucide="trending-up" style="width:20px; height:20px;"></i>
+        </div>
+        <h3 class="stat-value">$6,000</h3>
+        <p class="stat-label">Revenue</p>
+        <p class="stat-sub">/month</p>
+      </div>
+
+    </div>
+
+    <!-- 2-Column Grid -->
+    <div class="dashboard-grid">
+      
+      <!-- Left Column (Main Content) -->
+      <div class="dash-main">
+        
+        <div class="section-header" style="margin-top: 1rem;">
+          <h2 class="section-title">Pending Applications</h2>
+          <a href="#" class="view-all">View All</a>
+        </div>
+
+        <!-- Application 1 -->
+        <div class="app-tracker-card" style="padding: 1.5rem; margin-bottom: 1rem;">
+          <div style="display:flex; justify-content:space-between; align-items:flex-start;">
+            <div style="display:flex; gap:1rem; align-items:center;">
+              <div class="avatar" style="width:48px;height:48px; flex-shrink: 0;"><i data-lucide="user" style="width:24px;height:24px;"></i></div>
+              <div>
+                <div style="display:flex; align-items:center; gap:0.5rem; margin-bottom: 0.3rem;">
+                  <h3 style="font-weight:700; font-size:1.1rem; color:var(--text-dark);">Priya Sharma</h3>
+                  <i data-lucide="shield-check" style="width:16px;height:16px;color:var(--accent-green);"></i>
+                  <span style="background:var(--accent-blue-light); color:var(--accent-blue); padding:0.2rem 0.6rem; border-radius:12px; font-size:0.75rem; font-weight:600;">Student</span>
+                </div>
+                <div style="font-size:0.9rem; color:var(--text-muted); margin-bottom: 0.5rem;">Applied for: Modern Studio Apartment</div>
+                <div style="display:flex; gap:1rem; font-size:0.85rem; color:var(--text-muted);">
+                  <span style="display:flex; align-items:center; gap:0.2rem; color:#d97706; font-weight:600;"><i data-lucide="star" style="width:14px;height:14px;fill:currentColor;"></i> 4.8 Rating</span>
+                  <span>From India</span>
+                  <span>Applied 2026-05-10</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div style="display:flex; gap:1rem; margin-top: 1.5rem;">
+            <button class="btn btn-primary" style="background:var(--accent-green); padding:0.4rem 1.2rem;">Accept</button>
+            <button class="btn btn-outline" style="color:var(--accent-pink); border-color:var(--accent-pink-light); padding:0.4rem 1.2rem;">Reject</button>
+            <button class="btn" style="background:none; color:var(--text-dark); font-weight:600; padding:0.4rem;">View Profile</button>
+          </div>
+        </div>
+
+        <!-- Application 2 -->
+        <div class="app-tracker-card" style="padding: 1.5rem; margin-bottom: 2.5rem;">
+          <div style="display:flex; justify-content:space-between; align-items:flex-start;">
+            <div style="display:flex; gap:1rem; align-items:center;">
+              <div class="avatar" style="width:48px;height:48px; flex-shrink: 0;"><i data-lucide="user" style="width:24px;height:24px;"></i></div>
+              <div>
+                <div style="display:flex; align-items:center; gap:0.5rem; margin-bottom: 0.3rem;">
+                  <h3 style="font-weight:700; font-size:1.1rem; color:var(--text-dark);">Michael Chen</h3>
+                  <i data-lucide="shield-check" style="width:16px;height:16px;color:var(--accent-green);"></i>
+                  <span style="background:var(--accent-purple-light); color:var(--primary); padding:0.2rem 0.6rem; border-radius:12px; font-size:0.75rem; font-weight:600;">Professional</span>
+                </div>
+                <div style="font-size:0.9rem; color:var(--text-muted); margin-bottom: 0.5rem;">Applied for: Cozy 1BR Near University</div>
+                <div style="display:flex; gap:1rem; font-size:0.85rem; color:var(--text-muted);">
+                  <span style="display:flex; align-items:center; gap:0.2rem; color:#d97706; font-weight:600;"><i data-lucide="star" style="width:14px;height:14px;fill:currentColor;"></i> 4.9 Rating</span>
+                  <span>From China</span>
+                  <span>Applied 2026-05-12</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div style="display:flex; gap:1rem; margin-top: 1.5rem;">
+            <button class="btn btn-primary" style="background:var(--accent-green); padding:0.4rem 1.2rem;">Accept</button>
+            <button class="btn btn-outline" style="color:var(--accent-pink); border-color:var(--accent-pink-light); padding:0.4rem 1.2rem;">Reject</button>
+            <button class="btn" style="background:none; color:var(--text-dark); font-weight:600; padding:0.4rem;">View Profile</button>
+          </div>
+        </div>
+
+        <div class="section-header">
+          <h2 class="section-title">Your Properties</h2>
+          <a href="#" class="view-all" style="display:flex; align-items:center; gap:0.3rem;"><i data-lucide="plus" style="width:16px;height:16px;"></i> Add New</a>
+        </div>
+
+        <!-- Property 1 -->
+        <div class="app-tracker-card" style="padding: 1rem; margin-bottom: 1rem; display:flex; gap:1.5rem; align-items:center;">
+          <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=500&auto=format&fit=crop" style="width:200px; height:140px; object-fit:cover; border-radius:8px; flex-shrink:0;">
+          <div style="flex:1;">
+            <div style="display:flex; justify-content:space-between; align-items:flex-start;">
+              <div>
+                <h3 style="font-weight:700; font-size:1.1rem; color:var(--text-dark); margin-bottom:0.2rem;">Modern Studio Apartment</h3>
+                <div style="font-size:0.85rem; color:var(--text-muted); margin-bottom: 1.2rem; display:flex; align-items:center; gap:0.3rem;"><i data-lucide="map-pin" style="width:14px;height:14px;"></i> Downtown Toronto, ON</div>
+              </div>
+              <span style="background:var(--accent-green-light); color:#065f46; padding:0.2rem 0.6rem; border-radius:12px; font-size:0.75rem; font-weight:600;">Active</span>
+            </div>
+            
+            <div style="display:flex; gap:2.5rem; margin-bottom: 1.2rem;">
+              <div>
+                <div style="font-weight:700; font-size:1.3rem; color:var(--primary);">$1200</div>
+                <div style="font-size:0.75rem; color:var(--text-muted);">/month</div>
+              </div>
+              <div>
+                <div style="font-weight:700; font-size:1.3rem; color:var(--text-dark);">4</div>
+                <div style="font-size:0.75rem; color:var(--text-muted);">Applications</div>
+              </div>
+              <div>
+                <div style="font-weight:700; font-size:1.3rem; color:var(--text-dark);">87</div>
+                <div style="font-size:0.75rem; color:var(--text-muted);">Views</div>
+              </div>
+            </div>
+            
+            <div style="display:flex; gap:1.5rem; align-items:center;">
+              <button class="btn btn-outline" style="padding:0.4rem 1.2rem; font-size:0.85rem;">Edit</button>
+              <button class="btn" style="background:none; color:var(--text-dark); font-weight:600; font-size:0.85rem; padding:0;">View Analytics</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Property 2 -->
+        <div class="app-tracker-card" style="padding: 1rem; margin-bottom: 1.5rem; display:flex; gap:1.5rem; align-items:center;">
+          <img src="https://images.unsplash.com/photo-1502672260266-1c1c24240f38?w=500&auto=format&fit=crop" style="width:200px; height:140px; object-fit:cover; border-radius:8px; flex-shrink:0;">
+          <div style="flex:1;">
+            <div style="display:flex; justify-content:space-between; align-items:flex-start;">
+              <div>
+                <h3 style="font-weight:700; font-size:1.1rem; color:var(--text-dark); margin-bottom:0.2rem;">Cozy 1BR Near University</h3>
+                <div style="font-size:0.85rem; color:var(--text-muted); margin-bottom: 1.2rem; display:flex; align-items:center; gap:0.3rem;"><i data-lucide="map-pin" style="width:14px;height:14px;"></i> Vancouver, BC</div>
+              </div>
+              <span style="background:var(--accent-green-light); color:#065f46; padding:0.2rem 0.6rem; border-radius:12px; font-size:0.75rem; font-weight:600;">Active</span>
+            </div>
+            
+            <div style="display:flex; gap:2.5rem; margin-bottom: 1.2rem;">
+              <div>
+                <div style="font-weight:700; font-size:1.3rem; color:var(--primary);">$950</div>
+                <div style="font-size:0.75rem; color:var(--text-muted);">/month</div>
+              </div>
+              <div>
+                <div style="font-weight:700; font-size:1.3rem; color:var(--text-dark);">3</div>
+                <div style="font-size:0.75rem; color:var(--text-muted);">Applications</div>
+              </div>
+              <div>
+                <div style="font-weight:700; font-size:1.3rem; color:var(--text-dark);">62</div>
+                <div style="font-size:0.75rem; color:var(--text-muted);">Views</div>
+              </div>
+            </div>
+            
+            <div style="display:flex; gap:1.5rem; align-items:center;">
+              <button class="btn btn-outline" style="padding:0.4rem 1.2rem; font-size:0.85rem;">Edit</button>
+              <button class="btn" style="background:none; color:var(--text-dark); font-weight:600; font-size:0.85rem; padding:0;">View Analytics</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Right Column -->
+      <div class="dash-sidebar">
+        
+        <div class="quick-actions-card">
+          <h3 class="quick-actions-title">This Month</h3>
+          
+          <div style="margin-bottom: 1.5rem;">
+            <div style="display:flex; justify-content:space-between; font-size:0.85rem; color:var(--text-muted); margin-bottom:0.4rem;">
+              <span>Profile Views</span>
+              <span style="font-weight:700; color:var(--text-dark);">248</span>
+            </div>
+            <div style="height:6px; background:var(--bg-color); border-radius:3px; overflow:hidden;">
+              <div style="height:100%; width:75%; background:var(--primary);"></div>
+            </div>
+          </div>
+
+          <div style="margin-bottom: 1.5rem;">
+            <div style="display:flex; justify-content:space-between; font-size:0.85rem; color:var(--text-muted); margin-bottom:0.4rem;">
+              <span>Applications</span>
+              <span style="font-weight:700; color:var(--text-dark);">12</span>
+            </div>
+            <div style="height:6px; background:var(--bg-color); border-radius:3px; overflow:hidden;">
+              <div style="height:100%; width:45%; background:#a855f7;"></div>
+            </div>
+          </div>
+
+          <div style="margin-bottom: 1.5rem;">
+            <div style="display:flex; justify-content:space-between; font-size:0.85rem; color:var(--text-muted); margin-bottom:0.4rem;">
+              <span>Response Rate</span>
+              <span style="font-weight:700; color:var(--text-dark);">95%</span>
+            </div>
+            <div style="height:6px; background:var(--bg-color); border-radius:3px; overflow:hidden;">
+              <div style="height:100%; width:95%; background:var(--accent-green);"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="quick-actions-card" style="background: var(--accent-purple-light); border-color: rgba(109, 40, 217, 0.1);">
+          <h3 class="quick-actions-title" style="color:var(--text-dark);">Tips for Success</h3>
+          <ul style="list-style:none; padding:0; margin:0; font-size:0.9rem; color:var(--text-dark); display:flex; flex-direction:column; gap:1rem;">
+            <li style="display:flex; gap:0.5rem; align-items:flex-start;"><i data-lucide="check-circle-2" style="width:18px;height:18px;color:var(--primary);flex-shrink:0;margin-top:2px;"></i> Respond to applications within 24 hours</li>
+            <li style="display:flex; gap:0.5rem; align-items:flex-start;"><i data-lucide="check-circle-2" style="width:18px;height:18px;color:var(--primary);flex-shrink:0;margin-top:2px;"></i> Add high-quality photos to increase views</li>
+            <li style="display:flex; gap:0.5rem; align-items:flex-start;"><i data-lucide="check-circle-2" style="width:18px;height:18px;color:var(--primary);flex-shrink:0;margin-top:2px;"></i> Keep your availability calendar updated</li>
+          </ul>
+        </div>
+        
+      </div>
+    </div>
+  </div>
+
+  <script>
+    lucide.createIcons();
+  </script>
+</body>
+</html>

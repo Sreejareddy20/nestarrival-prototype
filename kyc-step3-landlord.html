@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NestArrival - Property Ownership Proof</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="register-body">
+
+  <div class="split-layout">
+    <!-- Left Side: Branding -->
+    <div class="split-left">
+      <div class="split-left-content">
+        <a href="index.html" class="logo-container logo-light">
+          <div class="logo-icon-bg logo-icon-bg-light">
+            <i data-lucide="home" class="logo-icon"></i>
+          </div>
+          <span class="logo-text text-white">NestArrival</span>
+        </a>
+
+        <div class="left-hero">
+          <div style="display:flex; align-items:center; gap:0.5rem; margin-bottom: 1.5rem;">
+            <i data-lucide="building" style="width:32px; height:32px; color:white;"></i>
+            <h1 class="left-title" style="margin-bottom: 0;">Landlord Verification</h1>
+          </div>
+          <p class="left-subtitle">Complete landlord-specific verification to list your properties and connect with verified tenants</p>
+
+          <ul class="verify-nav" style="margin-top: 2.5rem;">
+            <li class="active">
+              <div class="step-circle" style="background-color: var(--accent-green); color: white;"><i data-lucide="check" style="width:16px;height:16px;"></i></div>
+              <span>Select Government ID</span>
+            </li>
+            <li class="active">
+              <div class="step-circle" style="background-color: var(--accent-green); color: white;"><i data-lucide="check" style="width:16px;height:16px;"></i></div>
+              <span>Upload ID Documents</span>
+            </li>
+            <li class="active">
+              <div class="step-circle" style="background-color: white; color: var(--primary);">3</div>
+              <span>Property Ownership Proof</span>
+            </li>
+            <li>
+              <div class="step-circle">4</div>
+              <span>Address & Business Proof</span>
+            </li>
+            <li>
+              <div class="step-circle">5</div>
+              <span>Review & Submit</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="left-footer" style="display:flex; align-items:center; gap:0.5rem;">
+          <i data-lucide="shield" style="width:16px;height:16px;"></i>
+          <p>Your documents are encrypted and secure</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right Side: Form -->
+    <div class="split-right">
+      <div class="split-right-content">
+        
+        <a href="kyc-step2-landlord.html" class="back-link">
+          <i data-lucide="arrow-left" class="back-icon"></i> Back
+        </a>
+
+        <div class="progress-container">
+          <div class="progress-bars">
+            <div class="progress-bar active"></div>
+            <div class="progress-bar active"></div>
+            <div class="progress-bar active"></div>
+            <div class="progress-bar"></div>
+            <div class="progress-bar"></div>
+          </div>
+          <p class="progress-text">Step 3 of 5</p>
+        </div>
+
+        <div class="form-header">
+          <h2 class="form-title">Property Ownership Proof</h2>
+          <p class="form-subtitle">Upload documents proving property ownership</p>
+        </div>
+
+        <div style="margin-bottom: 1.5rem;">
+          <p style="font-weight: 600; font-size: 0.9rem; margin-bottom: 0.5rem; color: var(--text-dark);">Property Deed / Title / Mortgage Statement</p>
+          <label style="cursor: pointer; display: block;">
+            <input type="file" style="display: none;" accept=".jpg,.png,.pdf" onchange="if(this.files[0]) this.nextElementSibling.querySelector('.upload-title').textContent = this.files[0].name;">
+            <div class="upload-area" style="display: flex; align-items: center; justify-content: center; position: relative;">
+              <div style="position: absolute; left: 1.5rem; top: 50%; transform: translateY(-50%);">
+                <i data-lucide="building" style="width:32px;height:32px;color:var(--text-dark);"></i>
+              </div>
+              <div style="text-align: center;">
+                <div class="upload-icon-wrapper" style="margin: 0 auto 0.5rem;">
+                  <i data-lucide="upload" class="upload-icon"></i>
+                </div>
+                <p class="upload-title">Click to upload</p>
+                <p class="upload-subtitle">JPG, PNG, PDF (max 10MB)</p>
+              </div>
+            </div>
+          </label>
+        </div>
+
+        <div class="info-box" style="margin-bottom: 2rem;">
+          <p class="text-bold" style="color: var(--primary); margin-bottom: 0.8rem; font-size: 0.95rem;">Acceptable Documents:</p>
+          <ul style="color: var(--primary); font-size: 0.9rem; padding-left: 1.2rem; line-height: 1.8;">
+            <li>Property deed or title</li>
+            <li>Recent mortgage statement</li>
+            <li>Property tax bill</li>
+            <li>Rental property management agreement</li>
+          </ul>
+        </div>
+
+        <a href="kyc-step4-landlord.html" class="btn btn-primary btn-full btn-continue">Continue</a>
+
+      </div>
+    </div>
+  </div>
+
+  <script>
+    lucide.createIcons();
+  </script>
+</body>
+</html>

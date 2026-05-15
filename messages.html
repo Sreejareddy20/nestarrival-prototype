@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NestArrival - Messages</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="messages-page">
+
+  <!-- Header -->
+  <header class="messages-header">
+    <a href="dashboard.html" style="display:flex; align-items:center; gap:0.5rem; color:var(--text-dark); text-decoration:none; font-weight:500;">
+      <i data-lucide="arrow-left" style="width:18px;height:18px;"></i> Back
+    </a>
+    <h1 style="font-size: 1.2rem; font-weight: 700; margin-left: 1rem;">Messages</h1>
+  </header>
+
+  <!-- Main Container -->
+  <div class="messages-container">
+    
+    <!-- Left Sidebar (Chat List) -->
+    <div class="chat-sidebar">
+      
+      <div class="chat-search-container">
+        <div class="chat-search-wrapper">
+          <i data-lucide="search" style="width:18px;height:18px;"></i>
+          <input type="text" class="chat-search-input" placeholder="Search messages...">
+        </div>
+      </div>
+
+      <div class="chat-list">
+        
+        <!-- Active Chat -->
+        <a href="#" class="chat-list-item active">
+          <div class="avatar" style="width:40px;height:40px;flex-shrink:0;">
+            <i data-lucide="user" style="width:20px;height:20px;"></i>
+          </div>
+          <div class="chat-list-content">
+            <div class="chat-list-header">
+              <div class="chat-name">Sarah Johnson <i data-lucide="shield-check" style="width:14px;height:14px;color:var(--accent-green);"></i></div>
+              <div class="chat-time">10:30 AM</div>
+            </div>
+            <div class="chat-role">Landlord</div>
+            <div class="chat-property">Modern Studio Apartment</div>
+            <div class="chat-preview">The property is available from Septembe...</div>
+          </div>
+          <div class="unread-badge">2</div>
+        </a>
+
+        <!-- Chat 2 -->
+        <a href="#" class="chat-list-item">
+          <div class="avatar" style="width:40px;height:40px;flex-shrink:0;">
+            <i data-lucide="user" style="width:20px;height:20px;"></i>
+          </div>
+          <div class="chat-list-content">
+            <div class="chat-list-header">
+              <div class="chat-name">Michael Chen <i data-lucide="shield-check" style="width:14px;height:14px;color:var(--accent-green);"></i></div>
+              <div class="chat-time">Yesterday</div>
+            </div>
+            <div class="chat-role">Landlord</div>
+            <div class="chat-property">Cozy 1BR Near University</div>
+            <div class="chat-preview" style="color:var(--text-muted);">Yes, WiFi is included in the re...</div>
+          </div>
+        </a>
+
+        <!-- Chat 3 -->
+        <a href="#" class="chat-list-item">
+          <div class="avatar" style="width:40px;height:40px;flex-shrink:0;">
+            <i data-lucide="user" style="width:20px;height:20px;"></i>
+          </div>
+          <div class="chat-list-content">
+            <div class="chat-list-header">
+              <div class="chat-name">NestArrival Support <i data-lucide="shield-check" style="width:14px;height:14px;color:var(--accent-green);"></i></div>
+              <div class="chat-time">2 days ago</div>
+            </div>
+            <div class="chat-role">Support Team</div>
+            <div class="chat-preview" style="color:var(--text-muted);">How can we help you today?</div>
+          </div>
+        </a>
+
+      </div>
+    </div>
+
+    <!-- Right Area (Chat Window) -->
+    <div class="chat-window">
+      
+      <!-- Chat Header -->
+      <div class="chat-window-header">
+        <div style="display:flex; align-items:center; gap:1rem;">
+          <div class="avatar" style="width:48px;height:48px;">
+            <i data-lucide="user" style="width:24px;height:24px;"></i>
+          </div>
+          <div>
+            <div style="font-weight:600; font-size:1.1rem; color:var(--text-dark); display:flex; align-items:center; gap:0.3rem;">
+              Sarah Johnson <i data-lucide="shield-check" style="width:16px;height:16px;color:var(--accent-green);"></i>
+            </div>
+            <div style="font-size:0.85rem; color:var(--text-muted); margin-top:0.2rem;">Landlord</div>
+            <div style="font-size:0.85rem; color:var(--primary); margin-top:0.1rem;">Modern Studio Apartment</div>
+          </div>
+        </div>
+        <button class="btn btn-outline" style="border:none; padding:0.5rem;">
+          <i data-lucide="more-vertical" style="width:20px;height:20px;"></i>
+        </button>
+      </div>
+
+      <!-- Chat Messages -->
+      <div class="chat-messages">
+        
+        <div class="chat-date-separator">
+          <span class="chat-date-badge">Today</span>
+        </div>
+
+        <div class="msg-bubble-wrapper msg-received">
+          <div class="msg-bubble">
+            Hi! I saw your application for the Modern Studio Apartment. Thank you for your interest!
+          </div>
+          <div class="msg-time">10:00 AM</div>
+        </div>
+
+        <div class="msg-bubble-wrapper msg-sent">
+          <div class="msg-bubble">
+            Hello! Thank you for getting back to me. I have a few questions about the property.
+          </div>
+          <div class="msg-time">10:05 AM</div>
+        </div>
+
+        <div class="msg-bubble-wrapper msg-sent">
+          <div class="msg-bubble">
+            When is the earliest move-in date available?
+          </div>
+          <div class="msg-time">10:06 AM</div>
+        </div>
+
+        <div class="msg-bubble-wrapper msg-received">
+          <div class="msg-bubble">
+            The property is available from September 1st. Would that work for you?
+          </div>
+          <div class="msg-time">10:30 AM</div>
+        </div>
+
+      </div>
+
+      <!-- Chat Input Area -->
+      <div class="chat-input-area">
+        <div class="chat-input-container">
+          <button class="chat-action-btn"><i data-lucide="paperclip" style="width:20px;height:20px;"></i></button>
+          <button class="chat-action-btn"><i data-lucide="image" style="width:20px;height:20px;"></i></button>
+          <input type="text" class="chat-input-box" placeholder="Type a message...">
+          <button class="chat-send-btn"><i data-lucide="send" style="width:18px;height:18px; margin-right:2px; margin-bottom:2px;"></i></button>
+        </div>
+        <div class="chat-security-note">
+          <i data-lucide="shield" style="width:12px;height:12px;"></i> All messages are encrypted and monitored for safety
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+  <script>
+    lucide.createIcons();
+  </script>
+</body>
+</html>

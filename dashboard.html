@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NestArrival - Dashboard</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body style="background-color: var(--bg-color);">
+
+  <!-- Top Navigation -->
+  <nav class="dashboard-nav">
+    <a href="index.html" class="logo-container" style="text-decoration: none;">
+      <div class="logo-icon-bg">
+        <i data-lucide="home" class="logo-icon"></i>
+      </div>
+      <span class="logo-text">NestArrival</span>
+    </a>
+    
+    <div class="dashboard-icons">
+      <div class="icon-btn">
+        <i data-lucide="bell" style="width:22px; height:22px;"></i>
+        <div class="badge"></div>
+      </div>
+      <a href="messages.html" class="icon-btn" style="text-decoration:none;">
+        <i data-lucide="message-square" style="width:22px; height:22px;"></i>
+      </a>
+      <a href="settings.html" class="icon-btn" style="text-decoration:none;">
+        <i data-lucide="settings" style="width:22px; height:22px;"></i>
+      </a>
+      <a href="settings.html" class="avatar" style="text-decoration:none;">
+        <i data-lucide="user" style="width:20px; height:20px;"></i>
+      </a>
+    </div>
+  </nav>
+
+  <!-- Main Dashboard -->
+  <div class="dashboard-container">
+    
+    <div class="dashboard-header">
+      <h1 class="dashboard-title">Welcome back, John!</h1>
+      <p style="color: var(--text-muted); font-size: 1.05rem;">Find your perfect home with verified listings</p>
+    </div>
+
+    <!-- Premium Banner -->
+    <div class="premium-banner">
+      <i data-lucide="sparkles" class="premium-bg-icon"></i>
+      <div class="premium-content">
+        <h2 class="premium-title"><i data-lucide="crown" style="width:24px; height:24px;"></i> Unlock Premium Features</h2>
+        <p class="premium-desc">Get unlimited access to verified properties, AI assistance, and direct landlord contact for just $19/month</p>
+        <ul class="premium-features">
+          <li><div class="check-circle" style="width:20px; height:20px;"><i data-lucide="check" style="width:12px; height:12px;"></i></div> 100% refund if no house found in 30 days</li>
+          <li><div class="check-circle" style="width:20px; height:20px;"><i data-lucide="check" style="width:12px; height:12px;"></i></div> Direct messaging with landlords</li>
+          <li><div class="check-circle" style="width:20px; height:20px;"><i data-lucide="check" style="width:12px; height:12px;"></i></div> AI property assistant</li>
+        </ul>
+        <button class="btn" onclick="window.location.href='premium.html'" style="background-color: white; color: var(--primary); font-weight: 600;">Upgrade to Premium - $19/month</button>
+      </div>
+    </div>
+
+    <!-- Stats Grid -->
+    <div class="dash-stats-grid">
+      <div class="stat-card" onclick="window.location.href='saved-properties.html'" style="cursor:pointer;">
+        <div class="stat-icon-wrapper" style="background-color: var(--accent-blue-light); color: var(--accent-blue);">
+          <i data-lucide="search" style="width:20px; height:20px;"></i>
+        </div>
+        <h3 class="stat-value">12</h3>
+        <p class="stat-label">Saved Properties</p>
+        <p class="stat-sub">+3 this week</p>
+      </div>
+      <div class="stat-card" onclick="window.location.href='applications.html'" style="cursor:pointer;">
+        <div class="stat-icon-wrapper" style="background-color: var(--accent-pink-light); color: var(--accent-pink);">
+          <i data-lucide="heart" style="width:20px; height:20px;"></i>
+        </div>
+        <h3 class="stat-value">2</h3>
+        <p class="stat-label">Applications</p>
+        <p class="stat-sub">Pending review</p>
+      </div>
+      <div class="stat-card" onclick="window.location.href='messages.html'" style="cursor:pointer;">
+        <div class="stat-icon-wrapper" style="background-color: var(--accent-purple-light); color: var(--primary);">
+          <i data-lucide="message-square" style="width:20px; height:20px;"></i>
+        </div>
+        <h3 class="stat-value">5</h3>
+        <p class="stat-label">Messages</p>
+        <p class="stat-sub">3 unread</p>
+      </div>
+    </div>
+
+    <!-- 2-Column Grid -->
+    <div class="dashboard-grid">
+      
+      <!-- Left Column (Main Content) -->
+      <div class="dash-main">
+        
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">AI-Powered Recommendations</h2>
+            <p class="section-subtitle">Based on your preferences: Toronto, $1000-1500, Student</p>
+          </div>
+          <a href="search.html" style="color: var(--text-dark); font-weight: 600; font-size: 0.9rem; text-decoration: none;">View All</a>
+        </div>
+
+        <div class="property-list">
+          
+          <div class="property-card">
+            <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=500&auto=format&fit=crop" alt="Property" class="property-img">
+            <div class="property-details">
+              <div>
+                <div class="property-title-row">
+                  <h3 class="property-name">Modern Studio in Downtown Toronto <span class="badge-verified"><i data-lucide="shield-check" style="width:12px;height:12px;"></i> Verified</span></h3>
+                  <i data-lucide="heart" style="width:20px; height:20px; color: var(--text-muted); cursor: pointer;"></i>
+                </div>
+                <p class="property-loc"><i data-lucide="map-pin" style="width:14px; height:14px;"></i> Toronto, CA</p>
+              </div>
+              <div class="property-price-row">
+                <p class="property-price">$1200 <span>/month</span></p>
+                <div class="property-rating"><i data-lucide="star" style="width:14px;height:14px;fill:currentColor;"></i> <span>4.8</span></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="property-card">
+            <img src="https://images.unsplash.com/photo-1502672260266-1c1c24240f38?w=500&auto=format&fit=crop" alt="Property" class="property-img">
+            <div class="property-details">
+              <div>
+                <div class="property-title-row">
+                  <h3 class="property-name">Cozy 1BR near University <span class="badge-verified"><i data-lucide="shield-check" style="width:12px;height:12px;"></i> Verified</span></h3>
+                  <i data-lucide="heart" style="width:20px; height:20px; color: var(--text-muted); cursor: pointer;"></i>
+                </div>
+                <p class="property-loc"><i data-lucide="map-pin" style="width:14px; height:14px;"></i> Vancouver, CA</p>
+              </div>
+              <div class="property-price-row">
+                <p class="property-price">$950 <span>/month</span></p>
+                <div class="property-rating"><i data-lucide="star" style="width:14px;height:14px;fill:currentColor;"></i> <span>4.9</span></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="property-card">
+            <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=500&auto=format&fit=crop" alt="Property" class="property-img">
+            <div class="property-details">
+              <div>
+                <div class="property-title-row">
+                  <h3 class="property-name">Shared Room - Female Only <span class="badge-verified"><i data-lucide="shield-check" style="width:12px;height:12px;"></i> Verified</span></h3>
+                  <i data-lucide="heart" style="width:20px; height:20px; color: var(--text-muted); cursor: pointer;"></i>
+                </div>
+                <p class="property-loc"><i data-lucide="map-pin" style="width:14px; height:14px;"></i> Toronto, CA</p>
+              </div>
+              <div class="property-price-row">
+                <p class="property-price">$650 <span>/month</span></p>
+                <div class="property-rating"><i data-lucide="star" style="width:14px;height:14px;fill:currentColor;"></i> <span>4.7</span></div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="section-header" style="margin-top: 3rem; cursor:pointer;" onclick="window.location.href='applications.html'">
+          <h2 class="section-title">Your Applications</h2>
+        </div>
+
+        <div class="app-item">
+          <div>
+            <h4 class="app-title">Downtown Apartment</h4>
+            <p class="app-date">Applied on 2026-05-10</p>
+          </div>
+          <div class="app-badge review">Under Review</div>
+        </div>
+
+        <div class="app-item">
+          <div>
+            <h4 class="app-title">Student Housing Complex</h4>
+            <p class="app-date">Applied on 2026-05-12</p>
+          </div>
+          <div class="app-badge viewed">Viewed</div>
+        </div>
+
+      </div>
+
+      <!-- Right Column (Sidebar) -->
+      <div class="dash-sidebar">
+        
+        <div class="side-card">
+          <h3 class="side-card-title"><i data-lucide="map-pin" style="width:20px;height:20px;color:var(--primary);"></i> Search Preferences</h3>
+          <div class="pref-row">
+            <span class="pref-label">Location</span>
+            <span class="pref-value">Toronto, CA</span>
+          </div>
+          <div class="pref-row">
+            <span class="pref-label">Budget</span>
+            <span class="pref-value">$1000-1500</span>
+          </div>
+          <div class="pref-row" style="margin-bottom: 1.5rem;">
+            <span class="pref-label">Move-in Date</span>
+            <span class="pref-value">Sep 1, 2026</span>
+          </div>
+          <button class="btn btn-outline" style="width: 100%; font-size: 0.9rem; padding: 0.6rem;">Update Preferences</button>
+        </div>
+
+        <div class="section-header">
+          <h2 class="section-title">Recent Searches</h2>
+        </div>
+
+        <div class="search-item">
+          <div>
+            <p class="search-loc">Toronto, Canada</p>
+            <p class="search-budget">$1000-1500</p>
+          </div>
+          <i data-lucide="chevron-right" style="color:var(--text-light);width:18px;height:18px;"></i>
+        </div>
+
+        <div class="search-item" style="margin-bottom: 2rem;">
+          <div>
+            <p class="search-loc">Vancouver, Canada</p>
+            <p class="search-budget">$800-1200</p>
+          </div>
+          <i data-lucide="chevron-right" style="color:var(--text-light);width:18px;height:18px;"></i>
+        </div>
+
+        <div class="section-header">
+          <h2 class="section-title">Quick Actions</h2>
+        </div>
+
+        <ul class="action-list">
+          <li>
+          <a href="search.html" style="text-decoration:none; color:inherit; display:block;">
+            <div class="action-content">
+              <i data-lucide="search" style="width:18px;height:18px;color:var(--text-muted);"></i>
+              Search Properties
+            </div>
+            <i data-lucide="chevron-right" style="color:var(--text-light);width:18px;height:18px; position:absolute; right:0; top:50%; transform:translateY(-50%);"></i>
+          </a>
+          </li>
+          <li onclick="window.location.href='saved-properties.html'" style="cursor:pointer;">
+            <div class="action-content">
+              <i data-lucide="heart" style="width:18px;height:18px;color:var(--text-muted);"></i>
+              Saved Properties
+            </div>
+            <i data-lucide="chevron-right" style="color:var(--text-light);width:18px;height:18px;"></i>
+          </li>
+          <li onclick="window.location.href='messages.html'" style="cursor:pointer;">
+            <div class="action-content">
+              <i data-lucide="message-square" style="width:18px;height:18px;color:var(--text-muted);"></i>
+              Messages
+            </div>
+            <i data-lucide="chevron-right" style="color:var(--text-light);width:18px;height:18px;"></i>
+          </li>
+          <li>
+            <div class="action-content">
+              <i data-lucide="shield" style="width:18px;height:18px;color:var(--text-muted);"></i>
+              Verification Status
+            </div>
+            <i data-lucide="chevron-right" style="color:var(--text-light);width:18px;height:18px;"></i>
+          </li>
+        </ul>
+
+      </div>
+
+    </div>
+  </div>
+
+  <script>
+    lucide.createIcons();
+  </script>
+</body>
+</html>

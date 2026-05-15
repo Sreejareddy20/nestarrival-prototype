@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NestArrival - Application Tracker</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body style="background-color: var(--bg-color);">
+
+  <div class="container" style="max-width: 1000px; margin: 0 auto; padding: 2rem;">
+    
+    <a href="dashboard.html" style="display:inline-flex; align-items:center; gap:0.5rem; color:var(--text-dark); font-size:0.9rem; font-weight:500; text-decoration:none; margin-bottom: 2rem;">
+      <i data-lucide="arrow-left" style="width:16px;height:16px;"></i> Back to Dashboard
+    </a>
+
+    <div class="tracker-header">
+      <h1 class="tracker-title">Application Tracker</h1>
+      <p class="tracker-subtitle">Track the status of your property applications</p>
+    </div>
+
+    <!-- Stats -->
+    <div class="tracker-stats-grid">
+      <div class="tracker-stat-card">
+        <div class="tracker-stat-num blue">3</div>
+        <div class="tracker-stat-label">Total Applications</div>
+      </div>
+      <div class="tracker-stat-card">
+        <div class="tracker-stat-num green">1</div>
+        <div class="tracker-stat-label">Accepted</div>
+      </div>
+      <div class="tracker-stat-card">
+        <div class="tracker-stat-num yellow">1</div>
+        <div class="tracker-stat-label">Under Review</div>
+      </div>
+      <div class="tracker-stat-card">
+        <div class="tracker-stat-num red">1</div>
+        <div class="tracker-stat-label">Rejected</div>
+      </div>
+    </div>
+
+    <!-- Application 1: Accepted -->
+    <div class="app-tracker-card">
+      <div class="app-tracker-header">
+        <div class="app-tracker-info">
+          <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=500&auto=format&fit=crop" class="app-tracker-img" alt="Property">
+          <div class="app-tracker-details">
+            <h3>Modern Studio Apartment</h3>
+            <div class="app-tracker-meta">
+              <span><i data-lucide="map-pin" style="width:14px;height:14px;"></i> Downtown Toronto, ON</span>
+              <span><i data-lucide="calendar" style="width:14px;height:14px;"></i> Applied 2026-05-10</span>
+            </div>
+            <div class="app-tracker-price">$1200/month</div>
+            <div class="app-tracker-actions">
+              <a href="messages.html" class="app-action-link"><i data-lucide="message-square" style="width:16px;height:16px;"></i> Message Landlord</a>
+              <a href="property-details.html" class="app-action-link"><i data-lucide="eye" style="width:16px;height:16px;"></i> View Property</a>
+              <a href="#" class="app-action-link"><i data-lucide="file-text" style="width:16px;height:16px;"></i> View Application</a>
+            </div>
+          </div>
+        </div>
+        <div class="badge-status accepted">Accepted</div>
+      </div>
+
+      <div class="timeline-container">
+        <h4 class="timeline-title">Application Timeline</h4>
+        <div class="timeline-list">
+          <div class="timeline-item">
+            <div class="timeline-icon done"><i data-lucide="check" style="width:14px;height:14px;"></i></div>
+            <div class="timeline-content">
+              <div class="timeline-status">Applied</div>
+              <div class="timeline-date">2026-05-10 at 2:30 PM</div>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-icon done"><i data-lucide="check" style="width:14px;height:14px;"></i></div>
+            <div class="timeline-content">
+              <div class="timeline-status">Viewed by Landlord</div>
+              <div class="timeline-date">2026-05-11 at 10:15 AM</div>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-icon done"><i data-lucide="check" style="width:14px;height:14px;"></i></div>
+            <div class="timeline-content">
+              <div class="timeline-status">Under Review</div>
+              <div class="timeline-date">2026-05-12 at 3:45 PM</div>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-icon done"><i data-lucide="check" style="width:14px;height:14px;"></i></div>
+            <div class="timeline-content">
+              <div class="timeline-status">Accepted</div>
+              <div class="timeline-date">2026-05-13 at 9:20 AM</div>
+            </div>
+          </div>
+          <div class="timeline-item pending">
+            <div class="timeline-icon pending"><i data-lucide="clock" style="width:14px;height:14px;"></i></div>
+            <div class="timeline-content">
+              <div class="timeline-status">Move-in Scheduled</div>
+              <div class="timeline-date">Sep 1, 2026</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="next-steps-box">
+          <div class="next-steps-icon"><i data-lucide="file-text" style="width:18px;height:18px;"></i></div>
+          <div class="next-steps-content">
+            <h4>Next Steps</h4>
+            <p>Contact landlord to finalize lease agreement</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Application 2: Under Review -->
+    <div class="app-tracker-card">
+      <div class="app-tracker-header">
+        <div class="app-tracker-info">
+          <img src="https://images.unsplash.com/photo-1502672260266-1c1c24240f38?w=500&auto=format&fit=crop" class="app-tracker-img" alt="Property">
+          <div class="app-tracker-details">
+            <h3>Cozy 1BR Near University</h3>
+            <div class="app-tracker-meta">
+              <span><i data-lucide="map-pin" style="width:14px;height:14px;"></i> Vancouver, BC</span>
+              <span><i data-lucide="calendar" style="width:14px;height:14px;"></i> Applied 2026-05-12</span>
+            </div>
+            <div class="app-tracker-price">$950/month</div>
+            <div class="app-tracker-actions">
+              <a href="messages.html" class="app-action-link"><i data-lucide="message-square" style="width:16px;height:16px;"></i> Message Landlord</a>
+              <a href="property-details.html" class="app-action-link"><i data-lucide="eye" style="width:16px;height:16px;"></i> View Property</a>
+              <a href="#" class="app-action-link"><i data-lucide="file-text" style="width:16px;height:16px;"></i> View Application</a>
+            </div>
+          </div>
+        </div>
+        <div class="badge-status review">Under Review</div>
+      </div>
+
+      <div class="timeline-container">
+        <h4 class="timeline-title">Application Timeline</h4>
+        <div class="timeline-list">
+          <div class="timeline-item">
+            <div class="timeline-icon done"><i data-lucide="check" style="width:14px;height:14px;"></i></div>
+            <div class="timeline-content">
+              <div class="timeline-status">Applied</div>
+              <div class="timeline-date">2026-05-12 at 4:20 PM</div>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-icon done"><i data-lucide="check" style="width:14px;height:14px;"></i></div>
+            <div class="timeline-content">
+              <div class="timeline-status">Viewed by Landlord</div>
+              <div class="timeline-date">2026-05-13 at 11:30 AM</div>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-icon done"><i data-lucide="check" style="width:14px;height:14px;"></i></div>
+            <div class="timeline-content">
+              <div class="timeline-status">Under Review</div>
+              <div class="timeline-date">2026-05-13 at 2:00 PM</div>
+            </div>
+          </div>
+          <div class="timeline-item pending">
+            <div class="timeline-icon pending"><i data-lucide="clock" style="width:14px;height:14px;"></i></div>
+            <div class="timeline-content">
+              <div class="timeline-status">Decision Pending</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="next-steps-box">
+          <div class="next-steps-icon"><i data-lucide="file-text" style="width:18px;height:18px;"></i></div>
+          <div class="next-steps-content">
+            <h4>Next Steps</h4>
+            <p>Waiting for landlord decision</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Application 3: Rejected -->
+    <div class="app-tracker-card">
+      <div class="app-tracker-header">
+        <div class="app-tracker-info">
+          <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=500&auto=format&fit=crop" class="app-tracker-img" alt="Property">
+          <div class="app-tracker-details">
+            <h3>Spacious 2BR Family Home</h3>
+            <div class="app-tracker-meta">
+              <span><i data-lucide="map-pin" style="width:14px;height:14px;"></i> Mississauga, ON</span>
+              <span><i data-lucide="calendar" style="width:14px;height:14px;"></i> Applied 2026-05-08</span>
+            </div>
+            <div class="app-tracker-price">$1650/month</div>
+            <div class="app-tracker-actions">
+              <a href="messages.html" class="app-action-link"><i data-lucide="message-square" style="width:16px;height:16px;"></i> Message Landlord</a>
+              <a href="property-details.html" class="app-action-link"><i data-lucide="eye" style="width:16px;height:16px;"></i> View Property</a>
+              <a href="#" class="app-action-link"><i data-lucide="file-text" style="width:16px;height:16px;"></i> View Application</a>
+            </div>
+          </div>
+        </div>
+        <div class="badge-status rejected">Rejected</div>
+      </div>
+
+      <div class="timeline-container">
+        <h4 class="timeline-title">Application Timeline</h4>
+        <div class="timeline-list">
+          <div class="timeline-item">
+            <div class="timeline-icon done"><i data-lucide="check" style="width:14px;height:14px;"></i></div>
+            <div class="timeline-content">
+              <div class="timeline-status">Applied</div>
+              <div class="timeline-date">2026-05-08 at 1:15 PM</div>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-icon done"><i data-lucide="check" style="width:14px;height:14px;"></i></div>
+            <div class="timeline-content">
+              <div class="timeline-status">Viewed by Landlord</div>
+              <div class="timeline-date">2026-05-09 at 9:00 AM</div>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-icon done"><i data-lucide="check" style="width:14px;height:14px;"></i></div>
+            <div class="timeline-content">
+              <div class="timeline-status">Under Review</div>
+              <div class="timeline-date">2026-05-10 at 3:30 PM</div>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-icon done"><i data-lucide="check" style="width:14px;height:14px;"></i></div>
+            <div class="timeline-content">
+              <div class="timeline-status">Rejected</div>
+              <div class="timeline-date">2026-05-11 at 10:45 AM</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="next-steps-box">
+          <div class="next-steps-icon"><i data-lucide="file-text" style="width:18px;height:18px;"></i></div>
+          <div class="next-steps-content">
+            <h4>Next Steps</h4>
+            <p>Property no longer available</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    lucide.createIcons();
+  </script>
+</body>
+</html>

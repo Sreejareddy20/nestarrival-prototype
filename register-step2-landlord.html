@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NestArrival - Basic Information</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="register-body">
+
+  <div class="split-layout">
+    <!-- Left Side: Branding -->
+    <div class="split-left">
+      <div class="split-left-content">
+        <a href="index.html" class="logo-container logo-light">
+          <div class="logo-icon-bg logo-icon-bg-light">
+            <i data-lucide="home" class="logo-icon"></i>
+          </div>
+          <span class="logo-text text-white">NestArrival</span>
+        </a>
+
+        <div class="left-hero">
+          <h1 class="left-title">Join the world's most trusted housing platform</h1>
+          <p class="left-subtitle">Connect with verified landlords and find your perfect home abroad</p>
+
+          <ul class="left-features">
+            <li>
+              <div class="check-circle"><i data-lucide="check" class="check-icon"></i></div>
+              <span>Government-level KYC verification</span>
+            </li>
+            <li>
+              <div class="check-circle"><i data-lucide="check" class="check-icon"></i></div>
+              <span>AI-powered scam detection</span>
+            </li>
+            <li>
+              <div class="check-circle"><i data-lucide="check" class="check-icon"></i></div>
+              <span>100% refund guarantee</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="left-footer">
+          <p>Trusted by 120,000+ users worldwide</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right Side: Form -->
+    <div class="split-right">
+      <div class="split-right-content">
+        
+        <a href="register.html" class="back-link">
+          <i data-lucide="arrow-left" class="back-icon"></i> Back
+        </a>
+
+        <div class="progress-container">
+          <div class="progress-bars">
+            <div class="progress-bar active"></div>
+            <div class="progress-bar active"></div>
+            <div class="progress-bar"></div>
+            <div class="progress-bar"></div>
+          </div>
+          <p class="progress-text">Step 2 of 4</p>
+        </div>
+
+        <div class="form-header">
+          <h2 class="form-title">Basic Information</h2>
+          <p class="form-subtitle">Enter your personal details</p>
+        </div>
+
+        <div class="form-group" style="margin-bottom: -1px;">
+          <input type="text" class="form-input" placeholder="Full Legal Name" style="border-bottom-left-radius: 0; border-bottom-right-radius: 0;">
+        </div>
+        
+        <div class="form-group" style="margin-bottom: -1px;">
+          <input type="email" class="form-input" placeholder="Email Address" style="border-radius: 0;">
+        </div>
+        
+        <div class="form-group" style="margin-bottom: -1px;">
+          <input type="tel" class="form-input" placeholder="Phone Number with country code" style="border-radius: 0;">
+        </div>
+        
+        <div class="form-group" style="margin-bottom: -1px;">
+          <input type="password" class="form-input" placeholder="Password" style="border-radius: 0;">
+          <i data-lucide="eye" class="input-icon"></i>
+        </div>
+        
+        <div class="form-group" style="margin-bottom: 0.5rem;">
+          <input type="password" class="form-input" placeholder="Confirm Password" style="border-top-left-radius: 0; border-top-right-radius: 0;">
+        </div>
+        
+        <div style="font-size: 0.8rem; color: var(--text-muted); margin-bottom: 2rem;">
+          Password must be at least 8 characters with uppercase, lowercase, and numbers
+        </div>
+
+        <a href="register-step3-landlord.html" class="btn btn-primary btn-full btn-continue">Continue</a>
+
+        <div class="form-footer">
+          <p>Already have an account? <a href="login.html" class="text-link">Log in</a></p>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <script>
+    lucide.createIcons();
+  </script>
+</body>
+</html>

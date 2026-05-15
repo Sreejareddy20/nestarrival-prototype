@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NestArrival - Upload ID Documents</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="register-body">
+
+  <div class="split-layout">
+    <!-- Left Side: Branding -->
+    <div class="split-left">
+      <div class="split-left-content">
+        <a href="index.html" class="logo-container logo-light">
+          <div class="logo-icon-bg logo-icon-bg-light" style="background-color: transparent; border: 2px solid white; padding: 4px;">
+            <i data-lucide="shield" class="logo-icon"></i>
+          </div>
+          <span class="logo-text text-white">NestArrival</span>
+        </a>
+
+        <div class="left-hero">
+          <h1 class="left-title" style="display:flex; align-items:center; gap:1rem;"><i data-lucide="shield" style="width:48px; height:48px;"></i> KYC Verification</h1>
+          <p class="left-subtitle">Complete government-level verification to access all features and ensure platform safety</p>
+
+          <ul class="verify-nav" style="margin-top: 2rem;">
+            <li class="active">
+              <div class="step-circle" style="background-color: var(--accent-green); color: white;"><i data-lucide="check" style="width:16px;height:16px;"></i></div>
+              <span>Select ID Type</span>
+            </li>
+            <li class="active">
+              <div class="step-circle" style="background-color: white; color: var(--primary);">2</div>
+              <span>Upload ID Documents</span>
+            </li>
+            <li>
+              <div class="step-circle">3</div>
+              <span>Selfie Verification</span>
+            </li>
+            <li>
+              <div class="step-circle">4</div>
+              <span>Video Verification</span>
+            </li>
+            <li>
+              <div class="step-circle">5</div>
+              <span>Review & Submit</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="left-footer" style="display:flex; align-items:center; gap:0.5rem;">
+          <i data-lucide="shield-check" style="width:16px;height:16px;"></i>
+          <p>Your data is encrypted and secure</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right Side: Form -->
+    <div class="split-right">
+      <div class="split-right-content">
+        
+        <a href="kyc-step1.html" class="back-link">
+          <i data-lucide="arrow-left" class="back-icon"></i> Back
+        </a>
+
+        <div class="progress-container">
+          <div class="progress-bars">
+            <div class="progress-bar active"></div>
+            <div class="progress-bar active"></div>
+            <div class="progress-bar"></div>
+            <div class="progress-bar"></div>
+            <div class="progress-bar"></div>
+          </div>
+          <p class="progress-text">Step 2 of 5</p>
+        </div>
+
+        <div class="form-header">
+          <h2 class="form-title">Upload ID Documents</h2>
+          <p class="form-subtitle">Upload clear photos of both sides of your aadhaar</p>
+        </div>
+
+        <form action="#" method="GET">
+          
+          <span class="upload-label">Front Side</span>
+          <label style="cursor: pointer; display: block;">
+            <input type="file" style="display: none;" accept=".jpg,.png,.pdf" onchange="if(this.files[0]) this.nextElementSibling.querySelector('.upload-title').textContent = this.files[0].name;">
+            <div class="upload-box">
+              <i data-lucide="upload" class="upload-icon"></i>
+              <p class="upload-title">Click to upload</p>
+              <p class="upload-desc">JPG, PNG (max 5MB)</p>
+            </div>
+          </label>
+
+          <span class="upload-label">Back Side</span>
+          <label style="cursor: pointer; display: block;">
+            <input type="file" style="display: none;" accept=".jpg,.png,.pdf" onchange="if(this.files[0]) this.nextElementSibling.querySelector('.upload-title').textContent = this.files[0].name;">
+            <div class="upload-box">
+              <i data-lucide="upload" class="upload-icon"></i>
+              <p class="upload-title">Click to upload</p>
+              <p class="upload-desc">JPG, PNG (max 5MB)</p>
+            </div>
+          </label>
+
+          <div class="info-box" style="margin-top: 0;">
+            <span class="text-bold" style="color: var(--primary-dark);">Tips:</span> Take photos in good lighting, ensure all text is readable, and avoid glare or shadows
+          </div>
+
+          <a href="kyc-step2-success.html" class="btn btn-primary btn-full btn-continue" style="display: block; text-align: center;">Continue</a>
+
+        </form>
+
+      </div>
+    </div>
+  </div>
+
+  <script>
+    lucide.createIcons();
+  </script>
+</body>
+</html>

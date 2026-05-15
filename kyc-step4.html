@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NestArrival - Video Verification</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="register-body">
+
+  <div class="split-layout">
+    <!-- Left Side: Branding -->
+    <div class="split-left">
+      <div class="split-left-content">
+        <a href="index.html" class="logo-container logo-light">
+          <div class="logo-icon-bg logo-icon-bg-light" style="background-color: transparent; border: 2px solid white; padding: 4px;">
+            <i data-lucide="shield" class="logo-icon"></i>
+          </div>
+          <span class="logo-text text-white">NestArrival</span>
+        </a>
+
+        <div class="left-hero">
+          <h1 class="left-title" style="display:flex; align-items:center; gap:1rem;"><i data-lucide="shield" style="width:48px; height:48px;"></i> KYC Verification</h1>
+          <p class="left-subtitle">Complete government-level verification to access all features and ensure platform safety</p>
+
+          <ul class="verify-nav" style="margin-top: 2rem;">
+            <li class="active">
+              <div class="step-circle" style="background-color: var(--accent-green); color: white;"><i data-lucide="check" style="width:16px;height:16px;"></i></div>
+              <span>Select ID Type</span>
+            </li>
+            <li class="active">
+              <div class="step-circle" style="background-color: var(--accent-green); color: white;"><i data-lucide="check" style="width:16px;height:16px;"></i></div>
+              <span>Upload ID Documents</span>
+            </li>
+            <li class="active">
+              <div class="step-circle" style="background-color: var(--accent-green); color: white;"><i data-lucide="check" style="width:16px;height:16px;"></i></div>
+              <span>Selfie Verification</span>
+            </li>
+            <li class="active">
+              <div class="step-circle" style="background-color: white; color: var(--primary);">4</div>
+              <span>Video Verification</span>
+            </li>
+            <li>
+              <div class="step-circle">5</div>
+              <span>Review & Submit</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="left-footer" style="display:flex; align-items:center; gap:0.5rem;">
+          <i data-lucide="shield-check" style="width:16px;height:16px;"></i>
+          <p>Your data is encrypted and secure</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right Side: Form -->
+    <div class="split-right">
+      <div class="split-right-content">
+        
+        <a href="kyc-step3.html" class="back-link">
+          <i data-lucide="arrow-left" class="back-icon"></i> Back
+        </a>
+
+        <div class="progress-container">
+          <div class="progress-bars">
+            <div class="progress-bar active"></div>
+            <div class="progress-bar active"></div>
+            <div class="progress-bar active"></div>
+            <div class="progress-bar active"></div>
+            <div class="progress-bar"></div>
+          </div>
+          <p class="progress-text">Step 4 of 5</p>
+        </div>
+
+        <div class="form-header">
+          <h2 class="form-title">Video Verification</h2>
+          <p class="form-subtitle">Complete a short video verification to confirm your identity</p>
+        </div>
+
+        <form action="#" method="GET">
+          
+          <div class="camera-container" style="width: 100%; height: 280px; background: #000; border-radius: 12px; overflow: hidden; position: relative; margin-bottom: 1.5rem;">
+            <video id="camera-feed" autoplay playsinline style="width: 100%; height: 100%; object-fit: cover;"></video>
+            <div id="video-overlay" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; background: rgba(0,0,0,0.5); color: white;">
+              <i data-lucide="video" style="width: 48px; height: 48px; margin-bottom: 1rem;"></i>
+              <h3 style="font-size: 1.2rem; font-weight: 600; margin-bottom: 0.5rem;">Video Verification</h3>
+              <p style="font-size: 0.9rem; text-align: center; padding: 0 2rem;">Please look into the camera and follow instructions</p>
+            </div>
+            <button type="button" id="record-btn" class="btn btn-primary" style="position: absolute; bottom: 1rem; left: 50%; transform: translateX(-50%); border-radius: 30px; padding: 0.5rem 1.5rem; display: flex; align-items: center; gap: 0.5rem; z-index: 10;">
+              <div style="width: 12px; height: 12px; background: red; border-radius: 50%;"></div> <span id="record-text">Start Recording</span>
+            </button>
+          </div>
+
+          <div class="warning-box" style="margin-top: 1.5rem;">
+            <strong style="color: #92400e;">During verification:</strong> You'll need to show your face clearly and follow on-screen instructions
+          </div>
+
+          <a href="kyc-step5.html" class="btn btn-primary btn-full btn-continue" style="display: block; text-align: center;">Continue</a>
+
+        </form>
+
+      </div>
+    </div>
+  </div>
+
+  <script>
+    lucide.createIcons();
+    
+    // Camera Access logic
+    const video = document.getElementById('camera-feed');
+    const recordBtn = document.getElementById('record-btn');
+    const recordText = document.getElementById('record-text');
+    const overlay = document.getElementById('video-overlay');
+    let isRecording = false;
+
+    async function startCamera() {
+      try {
+        const stream = await navigator.mediaDevices.getUserMedia({ video: true, audio: true });
+        video.srcObject = stream;
+        video.muted = true; // prevent feedback
+      } catch (err) {
+        console.error("Camera access denied or unavailable", err);
+      }
+    }
+    
+    startCamera();
+
+    recordBtn.addEventListener('click', () => {
+      if (!isRecording) {
+        isRecording = true;
+        recordText.textContent = "Stop Recording";
+        recordBtn.style.background = "#ef4444";
+        overlay.style.display = "none";
+      } else {
+        isRecording = false;
+        recordText.textContent = "Processing...";
+        recordBtn.style.background = "var(--primary)";
+        setTimeout(() => {
+          window.location.href = "kyc-step4-success.html";
+        }, 1500);
+      }
+    });
+  </script>
+</body>
+</html>
